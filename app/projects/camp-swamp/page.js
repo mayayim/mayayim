@@ -28,8 +28,7 @@ export default function CampSwampPage() {
             &bull; 2024
           </p>
           <p className="mt-1 font-body text-sm text-[#3a5a8c]">
-            Lead Brand Designer + Media Relations Manager, 7 Weeks, Brand
-            Design, Project Management, Design Communication
+            Lead Brand Designer + Media Relations Manager, 7 Weeks, Brand Identity, Web Mockups, Photo + Video, Social Media, Team Management
           </p>
 
           <div className="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2">

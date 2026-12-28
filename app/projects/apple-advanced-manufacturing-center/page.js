@@ -28,8 +28,7 @@ export default function AMCPage() {
             BRAND STRATEGY + DESIGN &bull; INTERNSHIP &bull; 2026
           </p>
           <p className="mt-1 font-body text-sm text-[#e8590c]">
-            Brand Designer, 4 Months, Brand Management, Systems Design,
-            Stakeholder Communication
+            Brand Designer, 4 Months, Brand Strategy, Brand Guidelines, Copywriting, Packaging + Social Design
           </p>
 
           <p className="mt-4 font-body text-sm text-stone">

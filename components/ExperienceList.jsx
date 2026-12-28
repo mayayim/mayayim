@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function ExperienceList({ items }) {
   return (
     <ul className="space-y-3 text-base md:space-y-1">
@@ -17,7 +19,17 @@ export default function ExperienceList({ items }) {
           )}{" "}
           <span className="text-stone/60">[{e.year}]</span>
           <span className="block text-stone/60 md:ml-6 md:inline">
-            {e.description}
+            {e.prefix}
+            {e.descriptionHref ? (
+              <Link
+                href={e.descriptionHref}
+                className="hover:text-periwinkle transition-colors"
+              >
+                {e.description}
+              </Link>
+            ) : (
+              e.description
+            )}
           </span>
         </li>
       ))}

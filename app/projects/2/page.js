@@ -27,8 +27,9 @@ export default function TwoPage() {
             PRODUCT DESIGN &bull; INTERNSHIP &bull; 2026
           </p>
           <p className="mt-1 font-body text-sm text-periwinkle">
-            Product Designer, 7 Months, Product Management + Design, UX/UI,
-            AI Workflow Automation
+            Product Designer, 7 Months, Early Literacy Research, Bilingual
+            Language Development, Learning Experience Design, AI Workflow
+            Automation
           </p>
 
           <div className="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2">

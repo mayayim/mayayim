@@ -27,8 +27,7 @@ export default function JuntiPage() {
             PRODUCT MANAGEMENT &bull; CASE STUDY &bull; 2025
           </p>
           <p className="mt-1 font-body text-sm text-[#06725B]">
-            Líder De Proyecto, 1 Mes, Diseño De UX, Investigación De UX,
-            Español Y Cultura
+            Líder De Proyecto, 1 Mes, Investigación De Usuarios, Wireframes, Diseño De UX, Presentación En Español
           </p>
 
           <p className="mt-4 font-body text-sm text-stone">

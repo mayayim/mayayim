@@ -58,14 +58,44 @@ export default function GeorgiaTechProjectsPage() {
               />
             </a>
             <p className="mt-4 font-body text-base font-semibold text-ink">
-              [researching AI literacy in education ecosystems]
+              Researching AI Literacy in Education Ecosystems
             </p>
             <p className="mt-2 font-body text-sm uppercase tracking-wide text-stone">
-              AI COMMUNICATIONS RESEARCH &bull; CASE STUDY &bull; 2026
+              AI COMMUNICATIONS RESEARCH &bull; RESEARCH POSTER &bull; 2026
             </p>
             <p className="mt-1 font-body text-sm text-periwinkle">
-              AI Literacy, Education, Communication
+              Readability Analysis, Jargon Coding, Audience Analysis
             </p>
+
+            <a
+              href="/georgia-tech/openai-academy-audit.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-12 block"
+            >
+              <img
+                src="/georgia-tech/openai-academy-audit-cover.jpg"
+                alt="cover of the OpenAI Academy accessibility audit"
+                className="aspect-[4/3] w-full rounded-sm object-cover"
+              />
+            </a>
+            <p className="mt-4 font-body text-base font-semibold text-ink">
+              OpenAI Academy Accessibility Audit
+            </p>
+            <p className="mt-2 font-body text-sm uppercase tracking-wide text-stone">
+              AI ACCESSIBILITY RESEARCH &bull; AUDIT &bull; 2026
+            </p>
+            <p className="mt-1 font-body text-sm text-periwinkle">
+              Accessibility Auditing, WCAG 2.2, Screen Reader + Keyboard Testing
+            </p>
+            <a
+              href="/georgia-tech/openai-academy-audit.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-block font-body text-sm text-periwinkle hover:underline"
+            >
+              read the audit (PDF) ↗
+            </a>
           </section>
 
           <p className="mt-16 font-body text-sm font-semibold text-stone">
@@ -86,7 +116,7 @@ export default function GeorgiaTechProjectsPage() {
               2025
             </p>
             <p className="mt-1 font-body text-sm text-periwinkle">
-              Product Designer, 1 Day, Generative AI, UX/UI, Vibecoding
+              Product Designer, 1 Day, Interaction Design, Vibecoding (Figma Make)
             </p>
             <p className="mt-4 font-body text-sm leading-relaxed text-stone">
               the thinking of you project is an interactive platform to
@@ -121,8 +151,7 @@ export default function GeorgiaTechProjectsPage() {
               PRODUCT MANAGEMENT + DESIGN &bull; CASE STUDY &bull; 2026
             </p>
             <p className="mt-1 font-body text-sm text-periwinkle">
-              Project Lead, 1 Week, Project Management, Product Design,
-              UX/UI Research
+              Project Lead, 1 Week, User Research, Product Design, AI Prototyping
             </p>
             <p className="mt-2 font-body text-sm text-stone">
               <span className="text-stone">COLLABORATORS</span>{" "}
@@ -158,8 +187,7 @@ export default function GeorgiaTechProjectsPage() {
               PRODUCT DESIGN &bull; CASE STUDY &bull; 2026
             </p>
             <p className="mt-1 font-body text-sm text-periwinkle">
-              Product Designer, 1 Week, Product Design, AI Image Generation,
-              Prompt Engineering
+              Product Designer, 1 Week, Trend Research, Product Design, AI Image Generation
             </p>
             <p className="mt-4 font-body text-sm leading-relaxed text-stone">
               PLAYBACK is a small dual CD mixer that allows users to blend
@@ -192,8 +220,7 @@ export default function GeorgiaTechProjectsPage() {
               2025
             </p>
             <p className="mt-1 font-body text-sm text-periwinkle">
-              Project Lead, 1 Month, Project Management, Interaction Design,
-              Spatial Design
+              Project Lead, 1 Month, Team Leadership, Spatial UI, Prototyping, Visual Direction
             </p>
             <p className="mt-2 font-body text-sm text-stone">
               <span className="text-stone">COLLABORATORS</span>{" "}

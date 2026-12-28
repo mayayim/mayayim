@@ -28,8 +28,7 @@ export default function JaredsHeartOfSuccessPage() {
             BRAND DESIGN &bull; PRO BONO PROJECT &bull; 2024
           </p>
           <p className="mt-1 font-body text-sm text-[#e8590c]">
-            Lead Brand Designer, 6 Weeks, Brand Design, Content Management,
-            Stakeholder Communication
+            Lead Brand Designer, 6 Weeks, Brand Identity, Brand Guidelines, Design Handoff
           </p>
 
           <p className="mt-4 font-body text-sm text-stone">

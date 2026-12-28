@@ -27,8 +27,7 @@ export default function ImpulsePage() {
             COMMUNITY + SYSTEMS DESIGN &bull; CLUB FOUNDING &bull; 2026
           </p>
           <p className="mt-1 font-body text-sm text-periwinkle">
-            Co-Founder, 6 Months, Program Management, Systems Design,
-            Stakeholder Communication
+            Co-Founder, 6 Months, Community Building, Program Planning, Brand Design, Marketing Strategy
           </p>
 
           <p className="mt-4 font-body text-sm text-stone">

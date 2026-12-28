@@ -150,12 +150,12 @@ export default function AboutPage() {
           </p>
         </div>
 
-        <div className="shrink-0 space-y-3 text-right font-body text-sm text-stone sm:self-center">
+        <div className="shrink-0 space-y-3 text-center font-body text-sm text-stone sm:self-center lg:text-right">
           <p>this is me! ↓</p>
           <img
             src="/about/portrait.jpg"
             alt="maya"
-            className="ml-auto aspect-[4/5] w-52 rounded-sm object-cover"
+            className="mx-auto lg:mr-0 aspect-[4/5] w-52 rounded-sm object-cover"
           />
           <p>resume upon request</p>
         </div>
