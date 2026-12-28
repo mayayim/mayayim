@@ -3,6 +3,12 @@ import ExperienceList from "@/components/ExperienceList";
 
 const EXPERIENCE = [
   {
+    role: "georgia tech",
+    year: "present",
+    href: "https://www.gatech.edu",
+    description: "lmc + alis, id minor, ai in education research",
+  },
+  {
     role: "impulse",
     year: "2026",
     href: "https://www.instagram.com/impulsegatech/",

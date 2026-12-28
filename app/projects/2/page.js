@@ -71,7 +71,7 @@ export default function TwoPage() {
             <p className="mt-3 font-body text-4xl text-periwinkle sm:text-5xl">
               10.8 million children
             </p>
-            <p className="mt-5 whitespace-nowrap font-body text-sm text-stone">
+            <p className="mt-5 font-body text-sm text-stone lg:whitespace-nowrap">
               who live with at least one parent who speaks a non-English
               language at home.
             </p>

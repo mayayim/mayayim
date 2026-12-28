@@ -45,11 +45,23 @@ export default function GeorgiaTechProjectsPage() {
             <p className="font-body text-sm font-semibold text-stone">
               current projects @ Georgia Tech
             </p>
+            <a
+              href="/georgia-tech/ai-literacy.png"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 block"
+            >
+              <img
+                src="/georgia-tech/ai-literacy.png"
+                alt="research poster: Uncovering Accessibility Gaps in AI Education Resources"
+                className="w-full rounded-sm"
+              />
+            </a>
             <p className="mt-4 font-body text-base font-semibold text-ink">
               [researching AI literacy in education ecosystems]
             </p>
             <p className="mt-2 font-body text-sm uppercase tracking-wide text-stone">
-              AI COMMUNICATIONS RESEARCH &bull; CASE STUDY &bull; PRESENT
+              AI COMMUNICATIONS RESEARCH &bull; CASE STUDY &bull; 2026
             </p>
             <p className="mt-1 font-body text-sm text-periwinkle">
               AI Literacy, Education, Communication

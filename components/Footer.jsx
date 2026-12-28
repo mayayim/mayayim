@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="mt-auto flex items-end justify-between pb-10 pt-24 sm:pb-14">
+    <footer className="mt-auto flex items-end justify-between gap-4 pb-10 pt-24 sm:pb-14">
       <div className="font-body text-xs text-stone">
         <p className="font-semibold">
           making space for learning + development through digital spaces
@@ -24,7 +24,10 @@ export default function Footer() {
             href="mailto:myim32@gatech.edu"
             className="hover:text-periwinkle transition-colors"
           >
-            myim32 [at] gatech [dot] edu
+            <span className="sm:hidden">myim32@gatech.edu</span>
+            <span className="hidden sm:inline">
+              myim32 [at] gatech [dot] edu
+            </span>
           </a>
         </p>
       </div>
